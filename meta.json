@@ -1,0 +1,25 @@
+{
+  "repo": "lm-studio-setup",
+  "product": "LM Studio",
+  "kind": "ai",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-ai-19",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "lm-studio",
+    "lm-studio-windows",
+    "local-llm",
+    "model-runner",
+    "llm-tools",
+    "ai-desktop",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "unaflore.co",
+  "product_title": "LM Studio Windows Setup",
+  "preview_image": "banner.png"
+}
